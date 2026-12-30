@@ -367,6 +367,20 @@ Sythetic image/video captions and QAs used in PLM, please refer to the paper, Se
 ---
 
 ## Installation :wrench:
+
+The commands below target Linux with an NVIDIA GPU. The CUDA 12.4
+wheel index does not provide macOS builds. On Apple silicon with Python
+3.12, you can install the three pinned PyTorch packages from PyPI instead:
+
+```shell
+pip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1
+```
+
+This installs only the PyTorch packages. The CUDA-specific dependencies and
+examples that call `.cuda()` still require a CUDA environment.
+
+### Linux with CUDA 12.4
+
 ```shell
 git clone https://github.com/facebookresearch/perception_models.git
 cd perception_models
